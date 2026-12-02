@@ -2,20 +2,20 @@
  "version": 2,
  "fuente": "BBDD Inversiones Inmoyield - Clean",
  "avisos": [
-  "La caja prudente entra en negativo en Noviembre 2026 (-14.703 €); mínimo del horizonte: -874.241 €.",
-  "La «Caja + cobros - pagos 90 d» del cuadro por sociedad (-731.227 €) no coincide con la suma de los movimientos a 90 días (-1.044.241 €); suele deberse a movimientos sin sociedad o con un nombre de sociedad que no existe.",
-  "Movimientos sin sociedad asignada: Fin de Obra (-76.000 €)",
+  "La caja prudente entra en negativo en Diciembre 2026 (-727.338 €); mínimo del horizonte: -897.338 €.",
+  "La «Caja + cobros - pagos 90 d» del cuadro por sociedad (-897.338 €) no coincide con la suma de los movimientos a 90 días (-1.050.912 €); suele deberse a movimientos sin sociedad o con un nombre de sociedad que no existe.",
+  "Movimientos sin sociedad asignada: Fin de Obra (-86.560 €)",
   "Importe y nota no coinciden: Onda — devolución de principal e intereses (importe 120.000 €, nota «170K»)",
   "Cobros no confirmados incluidos en la proyección a 90 días: Onda — devolución de principal e intereses (120.000 €, Previsto); Carlet - cobro arras (197.179 €, Previsto)"
  ],
- "fechaReferencia": "2026-11-26",
+ "fechaReferencia": "2026-12-01",
  "sociedades": [
   {
    "sociedad": "Inmoyield 1",
    "fase": "Fase 1",
-   "caja": 116963.0,
+   "caja": 120851.46,
    "capitalInvertido": 5175584.94,
-   "cajaProyectada90d": -363037.0
+   "cajaProyectada90d": -359148.54
   },
   {
    "sociedad": "Inmoyield 2",
@@ -43,7 +43,7 @@
    "fase": "Fase 2",
    "caja": 266.0,
    "capitalInvertido": 300385.0,
-   "cajaProyectada90d": -339.0
+   "cajaProyectada90d": -170339.0
   },
   {
    "sociedad": "Inmoyield Fase 2 Desarrollo",
@@ -67,39 +67,19 @@
    "cajaProyectada90d": 917.0
   }
  ],
- "cajaTotal": 128311.0,
+ "cajaTotal": 132199.46,
  "capitalInvertido": 14660284.94,
  "capitalSinAsignar": 0,
  "meses": [
-  {
-   "mes": "Octubre 2026",
-   "iso": "2026-10",
-   "cobros": 0,
-   "pagos": 0,
-   "neto": 0,
-   "cajaAcumulada": 128311.0,
-   "cajaConVencimientos": 128311.0,
-   "cajaConFirmes": 128311.0
-  },
-  {
-   "mes": "Noviembre 2026",
-   "iso": "2026-11",
-   "cobros": 6957.5,
-   "pagos": -149971.5,
-   "neto": -143014.0,
-   "cajaAcumulada": -14703.0,
-   "cajaConVencimientos": 985297.0,
-   "cajaConFirmes": 985297.0
-  },
   {
    "mes": "Diciembre 2026",
    "iso": "2026-12",
    "cobros": 317179.0,
    "pagos": -1176716.93,
    "neto": -859537.93,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 2067627.07,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -727338.47,
+   "cajaConVencimientos": 2214529.53,
+   "cajaConFirmes": 272661.53
   },
   {
    "mes": "Enero 2027",
@@ -107,19 +87,19 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 2294522.27,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -727338.47,
+   "cajaConVencimientos": 2441424.73,
+   "cajaConFirmes": 272661.53
   },
   {
    "mes": "Febrero 2027",
    "iso": "2027-02",
    "cobros": 0,
-   "pagos": 0,
-   "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 5732782.27,
-   "cajaConFirmes": 125759.06999999995
+   "pagos": -170000.0,
+   "neto": -170000.0,
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 5709684.73,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Marzo 2027",
@@ -127,9 +107,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 9683365.33,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 9660267.79,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Abril 2027",
@@ -137,9 +117,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 9683365.33,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 9660267.79,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Mayo 2027",
@@ -147,9 +127,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 9683365.33,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 9660267.79,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Junio 2027",
@@ -157,9 +137,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 12737658.51,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 12714560.97,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Julio 2027",
@@ -167,9 +147,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 12737658.51,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 12714560.97,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Agosto 2027",
@@ -177,9 +157,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 12737658.51,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 12714560.97,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Septiembre 2027",
@@ -187,9 +167,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 13775684.76,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 13752587.22,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Octubre 2027",
@@ -197,9 +177,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 13775684.76,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 13752587.22,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Noviembre 2027",
@@ -207,9 +187,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 13775684.76,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 13752587.22,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Diciembre 2027",
@@ -217,9 +197,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 13775684.76,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 13752587.22,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Enero 2028",
@@ -227,9 +207,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 13775684.76,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 13752587.22,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Febrero 2028",
@@ -237,9 +217,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 13775684.76,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 13752587.22,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Marzo 2028",
@@ -247,9 +227,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 13775684.76,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 13752587.22,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Abril 2028",
@@ -257,9 +237,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 13775684.76,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 13752587.22,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Mayo 2028",
@@ -267,9 +247,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 13775684.76,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 13752587.22,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Junio 2028",
@@ -277,9 +257,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 16666076.5,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 16642978.96,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Julio 2028",
@@ -287,9 +267,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 16666076.5,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 16642978.96,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Agosto 2028",
@@ -297,9 +277,9 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 16666076.5,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 16642978.96,
+   "cajaConFirmes": 102661.53000000003
   },
   {
    "mes": "Septiembre 2028",
@@ -307,24 +287,34 @@
    "cobros": 0,
    "pagos": 0,
    "neto": 0,
-   "cajaAcumulada": -874240.93,
-   "cajaConVencimientos": 16666076.5,
-   "cajaConFirmes": 125759.06999999995
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 16642978.96,
+   "cajaConFirmes": 102661.53000000003
+  },
+  {
+   "mes": "Octubre 2028",
+   "iso": "2028-10",
+   "cobros": 0,
+   "pagos": 0,
+   "neto": 0,
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 16642978.96,
+   "cajaConFirmes": 102661.53000000003
+  },
+  {
+   "mes": "Noviembre 2028",
+   "iso": "2028-11",
+   "cobros": 0,
+   "pagos": 0,
+   "neto": 0,
+   "cajaAcumulada": -897338.47,
+   "cajaConVencimientos": 16642978.96,
+   "cajaConFirmes": 102661.53000000003
   }
  ],
- "mesDeficit": "Noviembre 2026",
- "minCajaAcumulada": -874240.93,
+ "mesDeficit": "Diciembre 2026",
+ "minCajaAcumulada": -897338.47,
  "movimientos": [
-  {
-   "fecha": "2026-02-15",
-   "concepto": "Esquivias (Provisión avance obras)",
-   "proyecto": "Esquivias2 (7viv.)",
-   "sociedad": "Inmoyield 4",
-   "tipo": "Pago",
-   "importe": -170000.0,
-   "estado": "Previsto",
-   "nota": null
-  },
   {
    "fecha": "2026-11-07",
    "concepto": "Carlet — aportación octubre",
@@ -371,7 +361,7 @@
    "proyecto": "Castelló Rugat (18 viv.)",
    "sociedad": null,
    "tipo": "Pago",
-   "importe": -76000.0,
+   "importe": -86560.0,
    "estado": "Comprometido",
    "nota": "tramos 2 y 3 de la última solicitud de capital."
   },
@@ -454,19 +444,29 @@
    "importe": -37970.0,
    "estado": "Comprometido",
    "nota": null
+  },
+  {
+   "fecha": "2027-02-15",
+   "concepto": "Esquivias (Provisión avance obras)",
+   "proyecto": "Esquivias2 (7viv.)",
+   "sociedad": "Inmoyield 4",
+   "tipo": "Pago",
+   "importe": -170000.0,
+   "estado": "Previsto",
+   "nota": null
   }
  ],
  "salidasFirmes": [
   {
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-02",
    "proyecto": "Albal",
    "situacion": "Vendido",
    "total": 1000000.0
   }
  ],
  "mesDeficitConFirmes": null,
- "minCajaConFirmes": 125759.06999999995,
+ "minCajaConFirmes": 102661.53000000003,
  "cobros90d": 324136.5,
- "pagos90d": -1496688.43,
- "cajaProyectada90d": -1044240.9299999999
+ "pagos90d": -1507248.43,
+ "cajaProyectada90d": -1050912.47
 }
