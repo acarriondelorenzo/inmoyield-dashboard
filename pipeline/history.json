@@ -301,6 +301,18 @@
      "detalle": "Situación: Enviado al registro → Escriturando"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-08",
+   "cambios": [
+    {
+     "tipo": "ya_no_activa",
+     "proyecto": "Alcántara 62 (Mad-7)",
+     "fase": "FASE 1",
+     "partner": "Domoblock",
+     "detalle": "Ya no aparece como 'Invertido' (antes 90.000 €)"
+    }
+   ]
   }
  ]
 }
