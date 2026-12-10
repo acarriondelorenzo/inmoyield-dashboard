@@ -1,18 +1,6 @@
 {
  "log": [
   {
-   "fecha": "2026-11-10",
-   "cambios": [
-    {
-     "tipo": "comentario",
-     "proyecto": "Albal",
-     "fase": "FASE 1",
-     "partner": "P&B",
-     "detalle": "Nuevo comentario: \"9.11 ingresado adelanto 130K\""
-    }
-   ]
-  },
-  {
    "fecha": "2026-11-12",
    "cambios": [
     {
@@ -311,6 +299,18 @@
      "fase": "FASE 1",
      "partner": "Domoblock",
      "detalle": "Ya no aparece como 'Invertido' (antes 90.000 €)"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "cambios": [
+    {
+     "tipo": "importe",
+     "proyecto": "Carlet (15 viv.)",
+     "fase": "FASE 1",
+     "partner": "PropHero",
+     "detalle": "Importe invertido: 266.059 € → 284.059 €"
     }
    ]
   }
