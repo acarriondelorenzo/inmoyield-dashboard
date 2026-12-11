@@ -313,6 +313,18 @@
      "detalle": "Importe invertido: 266.059 € → 284.059 €"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "cambios": [
+    {
+     "tipo": "importe",
+     "proyecto": "Esquivias2 (7viv.)",
+     "fase": "FASE 1",
+     "partner": "Sultan",
+     "detalle": "Importe invertido: 266.000 € → 267.000 €"
+    }
+   ]
   }
  ]
 }
