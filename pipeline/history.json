@@ -1,60 +1,6 @@
 {
  "log": [
   {
-   "fecha": "2026-11-12",
-   "cambios": [
-    {
-     "tipo": "comentario",
-     "proyecto": "Esquivias2 (7viv.)",
-     "fase": "FASE 2",
-     "partner": "Sultan",
-     "detalle": "Nuevo comentario: \"Modificación de proyecto para sacar una octava vivienda\""
-    },
-    {
-     "tipo": "importe",
-     "proyecto": "Esquivias2 (7viv.)",
-     "fase": "FASE 1",
-     "partner": "Sultan",
-     "detalle": "Importe invertido: 262.000 € → 266.000 €"
-    },
-    {
-     "tipo": "comentario",
-     "proyecto": "Esquivias2 (7viv.)",
-     "fase": "FASE 1",
-     "partner": "Sultan",
-     "detalle": "Nuevo comentario: \"Modificación de proyecto para sacar una octava vivienda\""
-    },
-    {
-     "tipo": "importe",
-     "proyecto": "Carlet (15 viv.)",
-     "fase": "FASE 2",
-     "partner": "PropHero",
-     "detalle": "Importe invertido: 1.372.025 € → 1.420.270 €"
-    },
-    {
-     "tipo": "comentario",
-     "proyecto": "Edif. Villaspesa (17 viv.)",
-     "fase": "FASE 2",
-     "partner": "ArtalPro",
-     "detalle": "Nuevo comentario: \"Inicio trabajos de limpieza\""
-    },
-    {
-     "tipo": "importe",
-     "proyecto": "Edif. Villaspesa (17 viv.)",
-     "fase": "FASE 1",
-     "partner": "ArtalPro",
-     "detalle": "Importe invertido: 404.000 € → 406.500 €"
-    },
-    {
-     "tipo": "comentario",
-     "proyecto": "Edif. Villaspesa (17 viv.)",
-     "fase": "FASE 1",
-     "partner": "ArtalPro",
-     "detalle": "Nuevo comentario: \"Inicio trabajos de limpieza\""
-    }
-   ]
-  },
-  {
    "fecha": "2026-11-14",
    "cambios": [
     {
