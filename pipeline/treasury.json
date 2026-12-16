@@ -14,7 +14,7 @@
    "sociedad": "Inmoyield 1",
    "fase": "Fase 1",
    "caja": 676977.0,
-   "capitalInvertido": 4385584.94,
+   "capitalInvertido": 4388359.74,
    "cajaProyectada90d": 420019.5
   },
   {
@@ -56,7 +56,7 @@
    "sociedad": "F Integradas 1",
    "fase": "Integradas",
    "caja": 102.0,
-   "capitalInvertido": 445500.0,
+   "capitalInvertido": 448500.0,
    "cajaProyectada90d": -14065.88
   },
   {
@@ -68,7 +68,7 @@
   }
  ],
  "cajaTotal": 693276.0,
- "capitalInvertido": 13889284.94,
+ "capitalInvertido": 13895059.74,
  "capitalSinAsignar": 0,
  "meses": [
   {
@@ -78,7 +78,7 @@
    "pagos": -1337248.43,
    "neto": -1210290.93,
    "cajaAcumulada": -517014.93,
-   "cajaConVencimientos": 1085078.27,
+   "cajaConVencimientos": 973053.07,
    "cajaConFirmes": -517014.93
   },
   {
@@ -88,7 +88,7 @@
    "pagos": 0,
    "neto": 427179.0,
    "cajaAcumulada": -89835.93,
-   "cajaConVencimientos": 1848927.27,
+   "cajaConVencimientos": 1736902.07,
    "cajaConFirmes": -89835.93
   },
   {
@@ -98,7 +98,7 @@
    "pagos": -170000.0,
    "neto": -170000.0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 5205387.27,
+   "cajaConVencimientos": 5093362.07,
    "cajaConFirmes": -259835.93
   },
   {
@@ -108,7 +108,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 9205970.33,
+   "cajaConVencimientos": 9093945.13,
    "cajaConFirmes": -259835.93
   },
   {
@@ -118,7 +118,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 9205970.33,
+   "cajaConVencimientos": 9093945.13,
    "cajaConFirmes": -259835.93
   },
   {
@@ -128,7 +128,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 9205970.33,
+   "cajaConVencimientos": 9093945.13,
    "cajaConFirmes": -259835.93
   },
   {
@@ -138,7 +138,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 12278263.51,
+   "cajaConVencimientos": 12166238.31,
    "cajaConFirmes": -259835.93
   },
   {
@@ -148,7 +148,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 12278263.51,
+   "cajaConVencimientos": 12166238.31,
    "cajaConFirmes": -259835.93
   },
   {
@@ -158,7 +158,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 12278263.51,
+   "cajaConVencimientos": 12285238.31,
    "cajaConFirmes": -259835.93
   },
   {
@@ -168,7 +168,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 13317289.76,
+   "cajaConVencimientos": 13328734.56,
    "cajaConFirmes": -259835.93
   },
   {
@@ -178,7 +178,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 13317289.76,
+   "cajaConVencimientos": 13328734.56,
    "cajaConFirmes": -259835.93
   },
   {
@@ -188,7 +188,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 13317289.76,
+   "cajaConVencimientos": 13328734.56,
    "cajaConFirmes": -259835.93
   },
   {
@@ -198,7 +198,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 13317289.76,
+   "cajaConVencimientos": 13328734.56,
    "cajaConFirmes": -259835.93
   },
   {
@@ -208,7 +208,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 13317289.76,
+   "cajaConVencimientos": 13328734.56,
    "cajaConFirmes": -259835.93
   },
   {
@@ -218,7 +218,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 13317289.76,
+   "cajaConVencimientos": 13328734.56,
    "cajaConFirmes": -259835.93
   },
   {
@@ -228,7 +228,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 13317289.76,
+   "cajaConVencimientos": 13328734.56,
    "cajaConFirmes": -259835.93
   },
   {
@@ -238,7 +238,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 13317289.76,
+   "cajaConVencimientos": 13328734.56,
    "cajaConFirmes": -259835.93
   },
   {
@@ -248,7 +248,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 13317289.76,
+   "cajaConVencimientos": 13328734.56,
    "cajaConFirmes": -259835.93
   },
   {
@@ -258,7 +258,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 16207681.5,
+   "cajaConVencimientos": 16219126.3,
    "cajaConFirmes": -259835.93
   },
   {
@@ -268,7 +268,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 16207681.5,
+   "cajaConVencimientos": 16219126.3,
    "cajaConFirmes": -259835.93
   },
   {
@@ -278,7 +278,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 16207681.5,
+   "cajaConVencimientos": 16219126.3,
    "cajaConFirmes": -259835.93
   },
   {
@@ -288,7 +288,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 16207681.5,
+   "cajaConVencimientos": 16219126.3,
    "cajaConFirmes": -259835.93
   },
   {
@@ -298,7 +298,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 16207681.5,
+   "cajaConVencimientos": 16219126.3,
    "cajaConFirmes": -259835.93
   },
   {
@@ -308,7 +308,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -259835.93,
-   "cajaConVencimientos": 16207681.5,
+   "cajaConVencimientos": 16219126.3,
    "cajaConFirmes": -259835.93
   }
  ],

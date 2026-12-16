@@ -259,6 +259,39 @@
      "detalle": "Importe invertido: 266.000 € → 267.000 €"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "cambios": [
+    {
+     "tipo": "nuevo_detectado",
+     "proyecto": "Guillem de Castro 46 (vlc38)",
+     "fase": "FASE 1",
+     "partner": "Domoblock",
+     "detalle": "Aparece en cartera activa por 110.000 €"
+    },
+    {
+     "tipo": "ya_no_activa",
+     "proyecto": "Jerónimo Zurita, 3",
+     "fase": "FASE 1",
+     "partner": "Domoblock",
+     "detalle": "Ya no aparece como 'Invertido' (antes 107.225 €)"
+    },
+    {
+     "tipo": "importe",
+     "proyecto": "Edif. Villaspesa (17 viv.)",
+     "fase": "FASE 2",
+     "partner": "ArtalPro",
+     "detalle": "Importe invertido: 39.000 € → 35.000 €"
+    },
+    {
+     "tipo": "importe",
+     "proyecto": "Edif. Villaspesa (17 viv.)",
+     "fase": "FASE 1",
+     "partner": "ArtalPro",
+     "detalle": "Importe invertido: 406.500 € → 413.500 €"
+    }
+   ]
   }
  ]
 }
