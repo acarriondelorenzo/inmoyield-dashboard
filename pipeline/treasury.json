@@ -3,26 +3,26 @@
  "fuente": "BBDD Inversiones Inmoyield - Clean",
  "avisos": [
   "La caja prudente entra en negativo en Diciembre 2026 (-543.431 €); mínimo del horizonte: -543.431 €.",
-  "La «Caja + cobros - pagos 90 d» del cuadro por sociedad (-209.087 €) no coincide con la suma de los movimientos a 90 días (-296.252 €); suele deberse a movimientos sin sociedad o con un nombre de sociedad que no existe.",
+  "La «Caja + cobros - pagos 90 d» del cuadro por sociedad (996.069 €) no coincide con la suma de los movimientos a 90 días (-296.252 €); suele deberse a movimientos sin sociedad o con un nombre de sociedad que no existe.",
   "Movimientos sin sociedad asignada: Fin de Obra (-86.560 €)",
   "Importe y nota no coinciden: Onda — devolución de principal e intereses (importe 120.000 €, nota «170K»)",
   "Cobros no confirmados incluidos en la proyección a 90 días: Onda — devolución de principal e intereses (120.000 €, Previsto); Carlet - cobro arras (197.179 €, Previsto); Intereses Albal (220.000 €, Previsto)"
  ],
- "fechaReferencia": "2026-12-07",
+ "fechaReferencia": "2026-12-16",
  "sociedades": [
   {
    "sociedad": "Inmoyield 1",
    "fase": "Fase 1",
    "caja": 657835.0,
    "capitalInvertido": 4388359.74,
-   "cajaProyectada90d": 390877.5
+   "cajaProyectada90d": 997835.0
   },
   {
    "sociedad": "Inmoyield 2",
    "fase": "Fase 1",
    "caja": 117.0,
    "capitalInvertido": 565454.0,
-   "cajaProyectada90d": -857.05
+   "cajaProyectada90d": 117.0
   },
   {
    "sociedad": "Inmoyield Fase 1 Desarrollo",
@@ -36,7 +36,7 @@
    "fase": "Fase 2",
    "caja": 4107.0,
    "capitalInvertido": 6487032.0,
-   "cajaProyectada90d": -511935.5
+   "cajaProyectada90d": 4107.0
   },
   {
    "sociedad": "Inmoyield 4",
@@ -50,14 +50,14 @@
    "fase": "Fase 2",
    "caja": 615.0,
    "capitalInvertido": 1704329.0,
-   "cajaProyectada90d": 92810.0
+   "cajaProyectada90d": 159824.0
   },
   {
    "sociedad": "F Integradas 1",
    "fase": "Integradas",
    "caja": 240.0,
    "capitalInvertido": 448500.0,
-   "cajaProyectada90d": -13927.88
+   "cajaProyectada90d": 240.0
   },
   {
    "sociedad": "F Integradas 2",
