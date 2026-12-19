@@ -1,32 +1,6 @@
 {
  "log": [
   {
-   "fecha": "2026-11-19",
-   "cambios": [
-    {
-     "tipo": "situacion",
-     "proyecto": "Modesto Lafuente 10",
-     "fase": "FASE 1",
-     "partner": "Domoblock",
-     "detalle": "Situación: Comercialización → Arras firmadas"
-    },
-    {
-     "tipo": "situacion",
-     "proyecto": "Pza. Rep. Ecuador, 7",
-     "fase": "FASE 2",
-     "partner": "Domoblock",
-     "detalle": "Situación: Comercialización → Arras firmadas"
-    },
-    {
-     "tipo": "situacion",
-     "proyecto": "Jerónimo Zurita, 3",
-     "fase": "FASE 1",
-     "partner": "Domoblock",
-     "detalle": "Situación: Vendido → Arras firmadas"
-    }
-   ]
-  },
-  {
    "fecha": "2026-11-21",
    "cambios": [
     {
