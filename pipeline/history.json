@@ -254,6 +254,25 @@
      "detalle": "Importe invertido: 406.500 € → 413.500 €"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-23",
+   "cambios": [
+    {
+     "tipo": "nuevo_detectado",
+     "proyecto": "Sueras - 11 viv.",
+     "fase": "FASE 1",
+     "partner": "",
+     "detalle": "Aparece en cartera activa por 5.000 €"
+    },
+    {
+     "tipo": "importe",
+     "proyecto": "Edif. Villaspesa (17 viv.)",
+     "fase": "FASE 1",
+     "partner": "ArtalPro",
+     "detalle": "Importe invertido: 413.500 € → 423.500 €"
+    }
+   ]
   }
  ]
 }

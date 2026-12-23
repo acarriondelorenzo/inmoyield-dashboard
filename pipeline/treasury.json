@@ -3,6 +3,7 @@
  "fuente": "BBDD Inversiones Inmoyield - Clean",
  "avisos": [
   "La caja prudente entra en negativo en Diciembre 2026 (-686.961 €); mínimo del horizonte: -686.961 €.",
+  "Hay 6.850 € de vencimientos de proyectos vivos con «Est. Fin1» caducada o vacía.",
   "La «Caja + cobros - pagos 90 d» del cuadro por sociedad (262.525 €) no coincide con la suma de los movimientos a 90 días (-319.782 €); suele deberse a movimientos sin sociedad o con un nombre de sociedad que no existe.",
   "Movimientos sin sociedad asignada: Fin de Obra (-86.560 €)",
   "Cobros no confirmados incluidos en la proyección a 90 días: Onda — devolución de principal e intereses (120.000 €, Previsto); Carlet - cobro arras (197.179 €, Previsto); Intereses Albal (220.000 €, Previsto)"
@@ -55,19 +56,19 @@
    "sociedad": "F Integradas 1",
    "fase": "Integradas",
    "caja": 2200.0,
-   "capitalInvertido": 448500.0,
+   "capitalInvertido": 458500.0,
    "cajaProyectada90d": 2200.0
   },
   {
    "sociedad": "F Integradas 2",
    "fase": "Integradas",
    "caja": 917.0,
-   "capitalInvertido": 0.0,
+   "capitalInvertido": 5000.0,
    "cajaProyectada90d": 917.0
   }
  ],
  "cajaTotal": 657630.0,
- "capitalInvertido": 13895059.74,
+ "capitalInvertido": 13910059.74,
  "capitalSinAsignar": 0,
  "meses": [
   {
@@ -167,7 +168,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 13155168.66,
+   "cajaConVencimientos": 13170068.66,
    "cajaConFirmes": -439781.93
   },
   {
@@ -177,7 +178,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 13155168.66,
+   "cajaConVencimientos": 13170068.66,
    "cajaConFirmes": -439781.93
   },
   {
@@ -187,7 +188,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 13155168.66,
+   "cajaConVencimientos": 13170068.66,
    "cajaConFirmes": -439781.93
   },
   {
@@ -197,7 +198,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 13155168.66,
+   "cajaConVencimientos": 13170068.66,
    "cajaConFirmes": -439781.93
   },
   {
@@ -207,7 +208,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 13155168.66,
+   "cajaConVencimientos": 13170068.66,
    "cajaConFirmes": -439781.93
   },
   {
@@ -217,7 +218,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 13155168.66,
+   "cajaConVencimientos": 13170068.66,
    "cajaConFirmes": -439781.93
   },
   {
@@ -227,7 +228,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 13155168.66,
+   "cajaConVencimientos": 13170068.66,
    "cajaConFirmes": -439781.93
   },
   {
@@ -237,7 +238,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 13155168.66,
+   "cajaConVencimientos": 13170068.66,
    "cajaConFirmes": -439781.93
   },
   {
@@ -247,7 +248,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 13155168.66,
+   "cajaConVencimientos": 13170068.66,
    "cajaConFirmes": -439781.93
   },
   {
@@ -257,7 +258,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 16045560.4,
+   "cajaConVencimientos": 16060460.4,
    "cajaConFirmes": -439781.93
   },
   {
@@ -267,7 +268,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 16045560.4,
+   "cajaConVencimientos": 16060460.4,
    "cajaConFirmes": -439781.93
   },
   {
@@ -277,7 +278,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 16045560.4,
+   "cajaConVencimientos": 16060460.4,
    "cajaConFirmes": -439781.93
   },
   {
@@ -287,7 +288,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 16045560.4,
+   "cajaConVencimientos": 16060460.4,
    "cajaConFirmes": -439781.93
   },
   {
@@ -297,7 +298,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 16045560.4,
+   "cajaConVencimientos": 16060460.4,
    "cajaConFirmes": -439781.93
   },
   {
@@ -307,7 +308,7 @@
    "pagos": 0,
    "neto": 0,
    "cajaAcumulada": -439781.93,
-   "cajaConVencimientos": 16045560.4,
+   "cajaConVencimientos": 16060460.4,
    "cajaConFirmes": -439781.93
   }
  ],
