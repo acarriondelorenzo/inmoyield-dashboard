@@ -1,25 +1,6 @@
 {
  "log": [
   {
-   "fecha": "2026-11-26",
-   "cambios": [
-    {
-     "tipo": "comentario",
-     "proyecto": "Castelló 120",
-     "fase": "FASE 1",
-     "partner": "Domoblock",
-     "detalle": "Nuevo comentario: \"Clausula protección del 14% activada. 25.11 retirada del mercado hasta navidades para redecorar.\""
-    },
-    {
-     "tipo": "importe",
-     "proyecto": "Edif. Villaspesa (17 viv.)",
-     "fase": "FASE 2",
-     "partner": "ArtalPro",
-     "detalle": "Importe invertido: 32.000 € → 39.000 €"
-    }
-   ]
-  },
-  {
    "fecha": "2026-11-29",
    "cambios": [
     {
